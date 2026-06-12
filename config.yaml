@@ -1,0 +1,5 @@
+environment_name: "l2rpn_case14_sandbox"
+ai_threshold: 0.7
+physics_thermal_limit: 0.8
+start_node: 0
+target_node: 7
